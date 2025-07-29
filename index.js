@@ -1,10 +1,13 @@
-import dotenv from "dotenv";
-dotenv.config();
+//import dotenv from "dotenv";
+//dotenv.config();
 //----------------------------------
 import express from "express";
+import cors from "cors";
 import {crearTarea, leerTareas, borrarTarea, editarEstado, editarTexto} from "./datos.js"
 
 const servidor = express();
+
+servidor.use(cors());
 
 servidor.use(express.json());
 
